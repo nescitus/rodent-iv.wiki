@@ -1,1 +1,1 @@
-Book filter
+[Book filter](https://github.com/nescitus/rodent-iv/wiki/Book-Filter)
